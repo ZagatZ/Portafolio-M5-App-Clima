@@ -1,14 +1,14 @@
 # 🌤️ App de Clima - Portafolio M5
 
-Una aplicación web moderna y funcional diseñada para consultar información meteorológica en tiempo real, desarrollada como parte del Bootcamp Frontend.
+Proyecto desarrollado para el Módulo 5 del Bootcamp Frontend, enfocado en el manejo de JavaScript asíncrono, POO (Programación Orientada a Objetos) y consumo de APIs REST.
 
 ---
 
-## 📝 Descripción del Proyecto
+## 📝 Descripción
 
-Esta **App de Clima** permite a los usuarios buscar el estado del tiempo actual en cualquier ciudad del mundo. El objetivo principal es ofrecer una interfaz intuitiva donde se visualicen datos clave como temperatura, humedad y condiciones climáticas, aplicando conceptos avanzados de manipulación del DOM y consumo de APIs externas.
+Esta aplicación permite visualizar el clima actual de múltiples ciudades y consultar un pronóstico detallado de 7 días para una ciudad específica. La App utiliza clases para gestionar la lógica de datos y la renderización dinámica de componentes visuales (cards, tablas y mensajes de resumen).
 
-**Temática:** Minimalismo y eficiencia de datos.
+**Temática:** Dashboard meteorológico con análisis estadístico semanal.
 
 ---
 
