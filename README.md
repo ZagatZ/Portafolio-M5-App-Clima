@@ -1,57 +1,44 @@
-# Proyecto de portafolio - Módulo 2
+# 🌤️ App de Clima - Portafolio M5
 
-Desarrollar la primera versión del frontend de una aplicación de clima, aplicando **HTML5 semántico**, **Bootstrap** para estilos y **diseño responsivo**, y **JavaScript** básico para la interacción. El trabajo se versiona en **Git/GitHub** e incluye un **README** descriptivo.
+Una aplicación web moderna y funcional diseñada para consultar información meteorológica en tiempo real, desarrollada como parte del Bootcamp Frontend.
 
 ---
 
-## Aplicación del tiempo
+## 📝 Descripción del Proyecto
 
-Esta aplicación muestra el tiempo actual en 10 localidades.
-Al hacer click en una de las localidades, te llevará a una vista de detalle mostrando el tiempo actual junto con un pronóstico para la siguiente semana.
+Esta **App de Clima** permite a los usuarios buscar el estado del tiempo actual en cualquier ciudad del mundo. El objetivo principal es ofrecer una interfaz intuitiva donde se visualicen datos clave como temperatura, humedad y condiciones climáticas, aplicando conceptos avanzados de manipulación del DOM y consumo de APIs externas.
 
-## Requisitos funcionales
+**Temática:** Minimalismo y eficiencia de datos.
 
-- Ejemplo de uso de JS 1: Navegación desde card
+---
 
-```js
-cardLinks.forEach(function (link) {
-  link.addEventListener('click', function () {
-    window.location.href = './detalle.html';
-  });
-});
-```
+## 🏗️ Estructura de Clases
 
-- Ejemplo de uso de JS 2: Modificando clases dependiendo de la ubicación:
+El corazón de la aplicación es la clase **`WeatherApp`**, que centraliza las siguientes responsabilidades:
 
-```js
-links.forEach(function (link) {
-  if (link.href === window.location.href) {
-    link.classList.add('active');
-  } else {
-    link.classList.remove('active');
-  }
-});
-```
+- **Gestión de Estado:** Maneja arreglos internos (`weather` y `cityForecast`) para almacenar la respuesta de la API.
+- **Consumo de API:** Implementa métodos asíncronos (`fetchWeather` y `fetchWeatherByName`) utilizando `async/await` y `Promise.all` para peticiones concurrentes.
+- **Renderización Dinámica:** \* `insertCardToDom`: Genera tarjetas dinámicas para el índice.
+  - `mostrarLugar`: Renderiza el detalle principal de una ciudad.
+  - `renderWeather` / `renderForecast`: Gestionan el flujo completo, incluyendo estados de carga (spinners).
+- **Lógica de Negocio:** Incluye los métodos `estadisticasPronostico` y `definirEstadoPredominante` para el procesamiento de datos.
 
-# Proyecto de portafolio - Módulo 4
+---
 
-## Requisitos técnicos
+## 🌐 API Utilizada
 
-### Modelado de datos
+El proyecto utiliza **WeatherAPI**, una interfaz robusta para datos meteorológicos.
 
-- [x] Definir en JavaScript un arreglo de lugares donde cada lugar sea un objeto con al menos:
-- [x] id, nombre, tempActual, estadoActual
-- [x] pronosticoSemanal: arreglo de objetos (cada objeto será un día de la semana) con dia, min, max y estado
+- **Nombre:** [WeatherAPI](https://www.weatherapi.com/)
 
-### Variables, condicionales, ciclos y funciones
+---
 
-- [x] Utilizar variables y constantes para guardar datos intermedios (suma de temperaturas, contadores, etc.).
-- [x] Utilizar ciclos (for, while o similar) para recorrer el pronóstico semanal y:
-  - [x] Calcular mínimo, máximo y promedio:
-  - [x] Contar cuántos días hay de cada tipo de clima.
-- [x] Utilizar condicionales (if, else if, else) para:
-  - [x] Evaluar estados del tiempo (ej.: si hay más días soleados que nublados → “Semana mayormente soleada”).
-  - [x] Generar el resumen textual de la semana.
-- [x] Definir al menos dos funciones:
-  - [x] Una función para buscar y obtener el objeto lugar a partir de un id o nombre.
-  - [x] Una función para calcular estadísticas a partir del pronosticoSemanal de un lugar y devolver un objeto con los resultados.
+## 🔗 Repositorio del Proyecto
+
+Puedes ver el código fuente y el historial de cambios aquí:
+
+👉 [https://github.com/ZagatZ/Portafolio-M5-App-Clima](https://github.com/ZagatZ/Portafolio-M5-App-Clima)
+
+---
+
+_Desarrollado para el Portafolio del Módulo 5._
